@@ -1,1 +1,1 @@
-print('not ok')
+print('ok ok')
