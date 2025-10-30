@@ -3,7 +3,7 @@
 BASE_URL = "api.spotify.com"
 
 def adunare_cu_10(numar1, numar2=10):
-    print(f"Se aduna {numar1} cu {numar2}")
+    print(f"Se adunasdasdasa {numar1} cu {numar2}")
     suma = numar1 + numar2
     print(BASE_URL)
     return suma
